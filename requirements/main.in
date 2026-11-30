@@ -1,2 +1,2 @@
-sigstore ~= 4.5
+sigstore ~= 4.6
 requests ~= 2.34
